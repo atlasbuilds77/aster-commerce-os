@@ -1,0 +1,9 @@
+{
+  "tier": "RED",
+  "action": "provision_service",
+  "provider": "render/static-site",
+  "maxSpendUsd": 0,
+  "requiresExplicitApproval": true,
+  "status": "blocked_until_orion_approves",
+  "requiredApprovalPhrase": "Aster, approve provisioning render/static-site with max spend $0 for hackathon/aster-commerce-os"
+}

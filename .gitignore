@@ -1,0 +1,21 @@
+node_modules/
+.DS_Store
+.env
+.env.*
+*.log
+
+# Packaging artifacts
+*.zip
+
+# Intermediate generated media; keep final mp4
+/demo-video/png/
+/demo-video/slides/
+/demo-video/*.aiff
+/demo-video/midframe.png
+/demo-video/concat.txt
+
+# Keep generated demo output checked in for judges
+!output/dashboard.html
+!output/*.md
+!output/*.json
+!output/stripe-projects-catalog.txt

@@ -1,0 +1,7 @@
+# Posted Tweet
+
+https://x.com/OrionZeroG/status/2067298723223544263
+
+Tweet ID: `2067298723223544263`
+
+Media ID: `2067298698175102977`

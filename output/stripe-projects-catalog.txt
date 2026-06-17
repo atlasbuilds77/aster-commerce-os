@@ -1,0 +1,162 @@
+
+[1m⡜ Service Catalog[0m
+[38;2;99;91;255m│[0m  [2m77 services from 49 providers across 19 categories · updated just now (fresh)[0m
+
+[1mHOSTING[0m
+    [36mbase44_projects/app        [0m  [92m●[0m [2m[3mFree[0m         [2mA Base44 app with AI services, hosting, database ...[0m
+    [36mblaxel/agent-drive         [0m  [92m●[0m [2m[3mFree[0m         [2mShared filesystem for agents to work on the same ...[0m
+    [36mblaxel/sandbox             [0m  [92m●[0m [2m[3mFree[0m         [2mSecure sandboxes that instantly suspend when idle...[0m
+    [36mcloudflare/containers      [0m  [93m●[0m [2m[3mPaid[0m         [2mRun code written in any programming language, bui...[0m
+    [36mcloudflare/workers         [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mBuild, deploy, and scale serverless apps and APIs...[0m
+    [36mdaytona/sandbox            [0m  [93m●[0m [2m[3mPaid[0m         [2mDaytona Sandbox - cloud compute environment for A...[0m
+    [36me2b/sandbox                [0m  [93m●[0m [2m[3mPaid[0m         [2mTeam-scoped E2B API access for creating and manag...[0m
+    [36mflyio/app                  [0m  [93m●[0m [2m[3mPaid[0m         [2mDeploy and run your applications globally[0m
+    [36mflyio/sprite               [0m  [93m●[0m [2m[3mPaid[0m         [2mStateful sandbox environments with checkpoint & r...[0m
+    [36mgitlab/project             [0m  [92m●[0m [2m[3mFree[0m         [2mGitLab project with built-in CI/CD, container reg...[0m
+    [36mhuggingface/platform       [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mFull access to the Hugging Face platform: models,...[0m
+    [36mlaravel_cloud/application  [0m  [93m●[0m [2m[3mPaid[0m         [2mLaravel application with a default production env...[0m
+    [36mnetlify/project            [0m  [92m●[0m [2m[3mFree[0m         [2mA hosted website backed by Netlify's global CDN. ...[0m
+    [36mrailway/hosting            [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mDeploy a GitHub repository (public or private) or...[0m
+    [36mrender/static-site         [0m  [92m●[0m [2m[3mFree[0m         [2mFree static site hosting with global CDN[0m
+    [36mrender/web-service         [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mManaged web service with pricing based on instanc...[0m
+    [36mvercel/project             [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mAn application deployed from a Git repository wit...[0m
+    [36mwordpress.com/site         [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mFree and Paid fully-managed WordPress sites with ...[0m
+
+[1mDATABASE[0m
+    [36mbase44_projects/app        [0m  [92m●[0m [2m[3mFree[0m         [2mA Base44 app with AI services, hosting, database ...[0m
+    [36mchroma/database            [0m  [93m●[0m [2m[3mPaid[0m         [2mA hosted search database for AI applications[0m
+    [36mclickhouse/clickhouse      [0m  [93m●[0m [2m[3mPaid[0m         [2mA ClickHouse Cloud service. Provision as many as ...[0m
+    [36mclickhouse/postgres        [0m  [92m●[0m [2m[3mFree[0m         [2mManaged Postgres Scale — production-grade fully m...[0m
+    [36mcloudflare/d1              [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mServerless SQL databases with SQLite semantics, W...[0m
+    [36mcloudflare/hyperdrive      [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mConnect Cloudflare Workers to existing Postgres o...[0m
+    [36mflyio/mpg                  [0m  [93m●[0m [2m[3mPaid[0m         [2mManaged PostgreSQL — high-availability clusters w...[0m
+    [36mlaravel_cloud/mysql        [0m  [93m●[0m [2m[3mPaid[0m         [2mManaged MySQL database with automated backups and...[0m
+    [36mneon/postgres              [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mPostgres with built-in auth — by Databricks[0m
+    [36mplanetscale/mysql          [0m  [93m●[0m [2m[3mPaid[0m         [2mFully managed MySQL database on PlanetScale[0m
+    [36mplanetscale/postgresql     [0m  [93m●[0m [2m[3mPaid[0m         [2mFully managed Postgres database on PlanetScale[0m
+    [36mprisma/database            [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mPrisma Postgres — managed Postgres for Stripe Pro...[0m
+    [36mrailway/mongo              [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mManaged MongoDB database on Railway.[0m
+    [36mrailway/postgres           [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mManaged PostgreSQL database on Railway.[0m
+    [36mrailway/redis              [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mManaged Redis cache on Railway.[0m
+    [36mrender/postgres            [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mManaged PostgreSQL database instance with pricing...[0m
+    [36msupabase/project           [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mA Supabase project with database, auth, and storage[0m
+    [36msupermemory/memory         [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mMemory for AI agents - context, SuperRAG, file sy...[0m
+    [36mturso/database             [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mFree SQLite-based database that's always on: no c...[0m
+    [36mupstash/redis              [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mUpstash Redis - Serverless Redis.[0m
+    [36mupstash/vector             [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mUpstash Vector - Serverless vector database.[0m
+
+[1mAI[0m
+    [36malgolia/application        [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mAlgolia Search & Discovery API[0m
+    [36mamplitude/analytics        [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mAmplitude Analytics - Product analytics, feature ...[0m
+    [36mbase44_projects/app        [0m  [92m●[0m [2m[3mFree[0m         [2mA Base44 app with AI services, hosting, database ...[0m
+    [36mblaxel/agent-drive         [0m  [92m●[0m [2m[3mFree[0m         [2mShared filesystem for agents to work on the same ...[0m
+    [36mblaxel/sandbox             [0m  [92m●[0m [2m[3mFree[0m         [2mSecure sandboxes that instantly suspend when idle...[0m
+    [36mchroma/database            [0m  [93m●[0m [2m[3mPaid[0m         [2mA hosted search database for AI applications[0m
+    [36mcloudflare/workers-ai      [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mRun AI models, powered by serverless GPUs, on Clo...[0m
+    [36mdaytona/sandbox            [0m  [93m●[0m [2m[3mPaid[0m         [2mDaytona Sandbox - cloud compute environment for A...[0m
+    [36melevenlabs/tts             [0m  [92m●[0m [2m[3mFree[0m         [2mElevenLabs Text-to-Speech API[0m
+    [36mexa/api                    [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mExa - the fastest, most accurate web search API.[0m
+    [36mgitlab/project             [0m  [92m●[0m [2m[3mFree[0m         [2mGitLab project with built-in CI/CD, container reg...[0m
+    [36mheygen/api                 [0m  [93m●[0m [2m[3mPaid[0m         [2mProgrammatic access to HeyGen's AI video generati...[0m
+    [36mhuggingface/bucket         [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mCreate a Storage Bucket for your data[0m
+    [36mhuggingface/platform       [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mFull access to the Hugging Face platform: models,...[0m
+    [36mkernel/project             [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mKernel project + API key for the full platform: c...[0m
+    [36mopenrouter/api             [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mOpenRouter — browse, compare, and use 400+ AI mod...[0m
+    [36mparallel/api               [0m  [93m●[0m [2m[3mPaid[0m         [2mParallel - agent-grade web tools and intelligence...[0m
+    [36mposthog/analytics          [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mPostHog — product analytics, session replay, real...[0m
+    [36mrunloop/sandbox            [0m  [93m●[0m [2m[3mPaid[0m         [2mRunloop Sandbox — cloud sandbox environment for A...[0m
+    [36msupermemory/memory         [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mMemory for AI agents - context, SuperRAG, file sy...[0m
+    [36mupstash/vector             [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mUpstash Vector - Serverless vector database.[0m
+
+[1mANALYTICS[0m
+    [36mamplitude/analytics        [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mAmplitude Analytics - Product analytics, feature ...[0m
+    [36mclickhouse/clickhouse      [0m  [93m●[0m [2m[3mPaid[0m         [2mA ClickHouse Cloud service. Provision as many as ...[0m
+    [36mgitlab/project             [0m  [92m●[0m [2m[3mFree[0m         [2mGitLab project with built-in CI/CD, container reg...[0m
+    [36mmixpanel/analytics         [0m  [93m●[0m [2m[3mPaid[0m         [2mMixpanel product analytics[0m
+    [36mposthog/analytics          [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mPostHog — product analytics, session replay, real...[0m
+
+[1mCOMMUNICATIONS[0m
+    [36magentmail/api              [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mAgentMail API — create inboxes to send and receiv...[0m
+    [36magentphone/number          [0m  [93m●[0m [2m[3mPaid[0m         [2mProvision a phone number with voice and messaging...[0m
+    [36mpostalform/mail            [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mAgentic postal mail infrastructure for uploading ...[0m
+    [36mtwilio/email               [0m  [93m●[0m [2m[3mPaid[0m         [2mSend emails at scale[0m
+    [36mupstash/qstash             [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mUpstash QStash - Serverless message queue.[0m
+
+[1mDOMAINS[0m
+    [36mcloudflare/registrar:domain[0m  [93m●[0m [2m[3mPaid[0m         [2mRegister a domain through Cloudflare Registrar as...[0m
+    [36msquarespace/domain         [0m  [93m●[0m [2m[3mPaid[0m         [2mRegister a domain with Squarespace[0m
+    [36mwordpress.com/domain       [0m  [93m●[0m [2m[3mPaid[0m         [2mDomain registration[0m
+
+[1mQUEUE[0m
+    [36mcloudflare/queues          [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mSend and receive messages with guaranteed deliver...[0m
+    [36minngest/app                [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mAn Inngest app for deploying reliable production ...[0m
+
+[1mBROWSER[0m
+    [36mbrowserbase/project        [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mA Browserbase project — managed cloud browsers fo...[0m
+    [36mcloudflare/browser-run     [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mRun headless browsers on Cloudflare for screensho...[0m
+    [36mkernel/project             [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mKernel project + API key for the full platform: c...[0m
+
+[1mAUTH[0m
+    [36mauth0/client               [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mSetup a mobile, web or IoT application to use Aut...[0m
+    [36mbase44_projects/app        [0m  [92m●[0m [2m[3mFree[0m         [2mA Base44 app with AI services, hosting, database ...[0m
+    [36mclerk/auth                 [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mClerk Authentication — drop-in auth for any frame...[0m
+    [36mneon/postgres              [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mPostgres with built-in auth — by Databricks[0m
+    [36mprivy/app                  [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mAuth and wallet functionality for your app[0m
+    [36msupabase/project           [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mA Supabase project with database, auth, and storage[0m
+    [36mworkos/auth                [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mWorkOS AuthKit — drop-in authentication with SSO,...[0m
+
+[1mCACHE[0m
+    [36mcloudflare/kv              [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mStore and read key-value data globally with low l...[0m
+    [36mlaravel_cloud/valkey       [0m  [93m●[0m [2m[3mPaid[0m         [2mManaged Valkey cache for session storage, queues,...[0m
+    [36mrailway/redis              [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mManaged Redis cache on Railway.[0m
+    [36mupstash/redis              [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mUpstash Redis - Serverless Redis.[0m
+
+[1mCDN[0m
+    [36mgitlab/project             [0m  [92m●[0m [2m[3mFree[0m         [2mGitLab project with built-in CI/CD, container reg...[0m
+
+[1mCI[0m
+    [36mgitlab/project             [0m  [92m●[0m [2m[3mFree[0m         [2mGitLab project with built-in CI/CD, container reg...[0m
+
+[1mECOMMERCE[0m
+    [36mwix/headless               [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mUse Wix Business to let your customers purchase p...[0m
+
+[1mFEATURE_FLAGS[0m
+    [36mamplitude/analytics        [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mAmplitude Analytics - Product analytics, feature ...[0m
+    [36mposthog/analytics          [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mPostHog — product analytics, session replay, real...[0m
+
+[1mOBSERVABILITY[0m
+    [36mgitlab/project             [0m  [92m●[0m [2m[3mFree[0m         [2mGitLab project with built-in CI/CD, container reg...[0m
+    [36msentry/project             [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mSentry project -- error tracking, performance mon...[0m
+    [36msentry/seer                [0m  [93m●[0m [2m[3mPaid[0m         [2mSentry Seer AI -- automated issue fixes and root ...[0m
+
+[1mPAYMENTS[0m
+    [36mmetronome/sandbox          [0m  [92m●[0m [2m[3mFree[0m         [2mMetronome sandbox - usage-based billing platform ...[0m
+    [36mprivy/app                  [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mAuth and wallet functionality for your app[0m
+
+[1mSANDBOX[0m
+    [36mblaxel/sandbox             [0m  [92m●[0m [2m[3mFree[0m         [2mSecure sandboxes that instantly suspend when idle...[0m
+    [36mdaytona/sandbox            [0m  [93m●[0m [2m[3mPaid[0m         [2mDaytona Sandbox - cloud compute environment for A...[0m
+    [36me2b/sandbox                [0m  [93m●[0m [2m[3mPaid[0m         [2mTeam-scoped E2B API access for creating and manag...[0m
+    [36mrunloop/sandbox            [0m  [93m●[0m [2m[3mPaid[0m         [2mRunloop Sandbox — cloud sandbox environment for A...[0m
+
+[1mSEARCH[0m
+    [36malgolia/application        [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mAlgolia Search & Discovery API[0m
+    [36mexa/api                    [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mExa - the fastest, most accurate web search API.[0m
+    [36mfirecrawl/api              [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mFirecrawl API — search, scrape, and extract the w...[0m
+    [36mparallel/api               [0m  [93m●[0m [2m[3mPaid[0m         [2mParallel - agent-grade web tools and intelligence...[0m
+    [36msupermemory/memory         [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mMemory for AI agents - context, SuperRAG, file sy...[0m
+    [36mupstash/search             [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mUpstash Search - Full-text + semantic search with...[0m
+
+[1mSTORAGE[0m
+    [36mblaxel/agent-drive         [0m  [92m●[0m [2m[3mFree[0m         [2mShared filesystem for agents to work on the same ...[0m
+    [36mcloudflare/r2:bucket       [0m  [93m●[0m [2m[3mPaid[0m         [2mCreate an R2 bucket with S3-compatible access for...[0m
+    [36mgitlab/project             [0m  [92m●[0m [2m[3mFree[0m         [2mGitLab project with built-in CI/CD, container reg...[0m
+    [36mhuggingface/bucket         [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mCreate a Storage Bucket for your data[0m
+    [36mrailway/bucket             [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mS3-compatible object storage on Railway. Powered ...[0m
+    [36msupabase/project           [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mA Supabase project with database, auth, and storage[0m
+    [36msupermemory/memory         [0m  [92m●[0m [2m[3mFree & Paid[0m  [2mMemory for AI agents - context, SuperRAG, file sy...[0m
+
+
+[2mNext steps[0m
+  stripe projects catalog <provider>
+  stripe projects add <provider>/<service>

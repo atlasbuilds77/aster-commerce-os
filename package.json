@@ -1,0 +1,13 @@
+{
+  "name": "aster-commerce-os",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "demo": "node src/demo.mjs",
+    "test": "node src/test.mjs",
+    "dashboard": "node src/render-dashboard.mjs",
+    "catalog": "node src/capture-stripe-projects.mjs",
+    "approval": "node src/approval-gate.mjs"
+  }
+}

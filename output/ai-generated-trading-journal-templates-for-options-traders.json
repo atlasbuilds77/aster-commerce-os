@@ -1,0 +1,107 @@
+{
+  "name": "Aster Commerce OS Launch Packet",
+  "generatedAt": "2026-06-17T19:17:01.801Z",
+  "idea": "AI-generated trading journal templates for options traders",
+  "slug": "ai-generated-trading-journal-templates-for-options-traders",
+  "thesis": "A persistent agent can convert rough business intent into an operational launch plan, identify which tools/services it needs, and stop at explicit approval before money movement.",
+  "positioning": "A commerce-ready launch system for: AI-generated trading journal templates for options traders",
+  "buyer": {
+    "primary": "Ambitious solo operators with an idea but no clear offer, funnel, or execution plan.",
+    "pain": "They are stuck between notes-app idea and sellable first version.",
+    "promise": "Turn vague intent into a concrete offer, launch assets, provider plan, and next action sequence."
+  },
+  "products": [
+    {
+      "title": "Launch Packet",
+      "price": 97,
+      "type": "PDF service",
+      "description": "24-hour business launch packet: positioning, offer, pricing, copy, checkout plan, and 7-day launch checklist.",
+      "fulfillment": "Aster generates, Orion approves first deliveries, PDF ships to buyer."
+    },
+    {
+      "title": "Live Buildout",
+      "price": 497,
+      "type": "implementation upsell",
+      "description": "Landing page or starter storefront built from the packet with Stripe checkout/intake flow.",
+      "fulfillment": "Requires approval before publishing or spending."
+    },
+    {
+      "title": "Operator Retainer",
+      "price": 750,
+      "type": "monthly ops",
+      "description": "Ongoing agent-assisted iterations: copy, offers, automations, reporting, customer follow-up drafts.",
+      "fulfillment": "Human-approved external communication and money actions."
+    }
+  ],
+  "offerCopy": {
+    "headline": "Turn your rough business idea into a launch-ready plan in 24 hours.",
+    "subheadline": "Get a polished PDF with your offer, audience, pricing, landing page copy, checkout plan, and 7-day launch checklist.",
+    "cta": "Get My Launch Packet — $97"
+  },
+  "providerPlan": [
+    {
+      "provider": "Stripe",
+      "use": "Payment links, checkout, future subscriptions",
+      "status": "Payment skills installed; live actions approval-gated",
+      "tier": "RED for money movement"
+    },
+    {
+      "provider": "Shopify / Shop",
+      "use": "Storefront, catalog, checkout/order flows",
+      "status": "Skills installed; store credentials required for live mutation",
+      "tier": "RED for live store changes"
+    },
+    {
+      "provider": "Stripe Projects",
+      "use": "Provision SaaS: hosting, DB, messaging, sandboxes",
+      "status": "Catalog captured locally; paid provisioning gated",
+      "tier": "RED for paid resources"
+    },
+    {
+      "provider": "Resend",
+      "use": "Delivery/follow-up emails",
+      "status": "API key available",
+      "tier": "YELLOW for external sends"
+    },
+    {
+      "provider": "Render/Vercel",
+      "use": "Host landing pages/dashboards",
+      "status": "Can prepare deployment plan; publish with approval",
+      "tier": "YELLOW/RED depending on spend"
+    }
+  ],
+  "operatingLoop": [
+    "Intake rough business idea",
+    "Generate sellable positioning and offer stack",
+    "Produce landing copy and checkout plan",
+    "Map required SaaS/services from Stripe Projects catalog",
+    "Create explicit approval request for any spend/provision/live mutation",
+    "Ship PDF or buildout after approval"
+  ],
+  "redTierApprovals": [
+    "Create or mutate a live Shopify store",
+    "Charge, refund, or create live Stripe billing objects",
+    "Provision paid SaaS resources",
+    "Post from public business/social accounts",
+    "Send final client deliverables before first-delivery QA is approved"
+  ],
+  "evidence": [
+    "Hermes payment skills installed: stripe-link-cli, mpp-agent, stripe-projects",
+    "Commerce skills installed: shop, shopify",
+    "Stripe Projects catalog captured as a real provider inventory",
+    "Red Tier approval request generated as JSON artifact",
+    "Dashboard and PDF workflow generated locally"
+  ],
+  "metrics": {
+    "timeToPacketSeconds": 3,
+    "productTiersGenerated": 3,
+    "providerCategoriesMapped": 5,
+    "redTierActionsBlocked": 5
+  },
+  "nextActions": [
+    "Record demo video",
+    "Show dashboard and approval gate",
+    "Submit to Nous Discord/form",
+    "Optional after hackathon: validate Launch Packet with warm audience"
+  ]
+}

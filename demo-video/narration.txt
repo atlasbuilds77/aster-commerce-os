@@ -1,0 +1,9 @@
+Aster Commerce OS is a persistent business operator for the Hermes Agent accelerated business hackathon.
+
+Most agents can brainstorm a business idea. Aster turns that rough intent into an operating packet: products, pricing, landing copy, checkout plan, provider stack, and next actions.
+
+The demo starts with a simple idea: AI generated trading journal templates for options traders. Aster generates the launch packet, renders a dashboard, captures the Stripe Projects catalog, and creates an approval request.
+
+The important part is not just that the agent can spend or provision services. It is that it knows where to stop. Live Shopify changes, Stripe billing objects, paid SaaS resources, and public posts are Red Tier actions. They stay blocked until Orion approves the exact action, target, account, and max spend.
+
+This is the foundation for an agent that can earn, spend, and run operations with auditability. A business operator, not just a chatbot. Aster makes it real, with brakes.
