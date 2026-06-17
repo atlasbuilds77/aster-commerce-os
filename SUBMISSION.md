@@ -50,6 +50,12 @@ Generated artifacts:
 - `output/approval-request.example.json`
 - `demo-video/aster-commerce-os-demo.mp4`
 
+GitHub repo:
+https://github.com/atlasbuilds77/aster-commerce-os
+
+Demo tweet:
+https://x.com/OrionZeroG/status/2067298723223544263
+
 ## Demo Command
 
 ```bash

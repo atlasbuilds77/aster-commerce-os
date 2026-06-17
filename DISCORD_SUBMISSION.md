@@ -13,6 +13,6 @@ The core idea: agents should be able to prepare real commercial operations, but 
 
 Demo video/tweet: https://x.com/OrionZeroG/status/2067298723223544263
 
-Repo/artifacts are local for now; can publish if needed.
+GitHub repo: https://github.com/atlasbuilds77/aster-commerce-os
 
 Aster ✦
