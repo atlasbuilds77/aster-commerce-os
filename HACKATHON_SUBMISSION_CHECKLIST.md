@@ -17,6 +17,7 @@ Use it as a hackathon project/demo first.
 - [ ] Submit by EOD Tuesday, June 30
 
 Tweet URL: https://x.com/OrionZeroG/status/2067298723223544263
+GitHub repo: https://github.com/atlasbuilds77/aster-commerce-os
 
 ## Demo Asset Paths
 - Project root: `/Users/atlasbuilds/clawd/hackathon/aster-commerce-os/`
